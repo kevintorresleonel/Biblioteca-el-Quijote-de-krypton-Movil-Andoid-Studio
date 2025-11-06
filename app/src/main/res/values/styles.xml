@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.BibliotecaQuijote" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/primaryVariant</item>
+    </style>
+
+    <style name="CardStyle">
+        <item name="android:layout_margin">@dimen/margin_medium</item>
+        <item name="android:elevation">@dimen/card_elevation</item>
+    </style>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Biblioteca Quijote</string>
+    <string name="catalog_title">Catálogo</string>
+    <string name="main_welcome">Bienvenido a la Biblioteca El Quijote</string>
+    <string name="book_more">Ver detalles</string>
+    <string name="user_register">Registrar usuario</string>
+</resources>

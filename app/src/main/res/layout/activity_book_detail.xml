@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:padding="0dp"
+    tools:context=".ui.catalog.BookDetailActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Toolbar superior reutilizable -->
+        <include
+            layout="@layout/include_toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Imagen principal del libro -->
+        <ImageView
+            android:id="@+id/imgCoverDetail"
+            android:layout_width="match_parent"
+            android:layout_height="260dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/ic_book"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:transitionName="coverTransition" />
+
+        <!-- Contenido general -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Título -->
+            <TextView
+                android:id="@+id/tvTitleDetail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="El Ingenioso Hidalgo Don Quijote de la Mancha"
+                android:textStyle="bold"
+                android:textColor="@color/primary_text"
+                android:textSize="22sp" />
+
+            <!-- Autor -->
+            <TextView
+                android:id="@+id/tvAuthorDetail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Por Miguel de Cervantes Saavedra"
+                android:textColor="@color/secondary_text"
+                android:layout_marginTop="4dp"
+                android:textSize="16sp" />
+
+            <!-- Línea divisoria -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp"
+                android:background="@color/divider" />
+
+            <!-- Descripción -->
+            <TextView
+                android:id="@+id/tvDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Una de las obras más importantes de la literatura universal. Don Quijote, un hidalgo español que pierde la cordura por leer demasiados libros de caballería, emprende aventuras junto a su fiel escudero Sancho Panza, luchando contra molinos que cree gigantes y enfrentando un mundo que no comprende su idealismo."
+                android:textColor="@color/secondary_text"
+                android:lineSpacingExtra="4dp"
+                android:textSize="15sp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Ficha técnica -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ficha técnica"
+                android:textStyle="bold"
+                android:textColor="@color/primary_text"
+                android:textSize="18sp"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="8dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Año de publicación: 1605"
+                    android:textColor="@color/secondary_text"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Género: Novela, sátira, caballeresca"
+                    android:textColor="@color/secondary_text"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Idioma original: Español"
+                    android:textColor="@color/secondary_text"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Disponibilidad: 4 ejemplares"
+                    android:textColor="@color/secondary_text"
+                    android:textSize="15sp" />
+            </LinearLayout>
+
+            <!-- Botón de acción -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRequestLoan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Solicitar préstamo"
+                android:layout_marginTop="24dp"
+                android:textAllCaps="false"
+                android:backgroundTint="@color/primary"
+                android:textColor="@android:color/white"
+                app:cornerRadius="24dp"
+                app:icon="@drawable/ic_book"
+                app:iconGravity="textStart"
+                app:iconPadding="12dp" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
